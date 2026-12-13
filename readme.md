@@ -20,9 +20,9 @@
 | 项目 | 文档站 | 文档仓库 |
 | --- | --- | --- |
 | jfinal-aop | https://jfinal-aop.io.nexus/ | https://github.com/litongjava/jfinal-aop-docs |
-| java-db | https://java-db.io.nexus/ | https://github.com/litongjava/java-db-docs |
-| api-table | https://api-table.io.nexus/ | https://github.com/litongjava/api-table-docs |
-| java-openai | https://java-openai.io.nexus/ | https://github.com/litongjava/java-openai-docs |
+| java-db | https://java-db.io.nexus/ | https://github.com/io-nexus/java-db-docs |
+| api-table | https://api-table.io.nexus/ | https://github.com/io-nexus/api-table-docs |
+| java-openai | https://java-openai.io.nexus/ | https://github.com/io-nexus/java-openai-docs |
 | Telegram Bot | https://telegram-bot.io.nexus/ | https://github.com/litongjava/telegram-bot-docs |
 | deepseek-browser-use | https://deepseek-browser-use.io.nexus/ | https://github.com/litongjava/deepseek-browser-use-docs |
 | 面试题 | https://interview-questions.io.nexus/ | https://github.com/litongjava/interview-questions |

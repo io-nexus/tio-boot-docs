@@ -76,12 +76,12 @@ _2023.01 - 至今_
 **tio-boot**
 
 - 基于 Java AIO 的高性能异步非阻塞 Web 中间件，适用于高并发场景
-- [GitHub](https://github.com/litongjava/tio-boot) | [文档](https://tio-boot.litongjava.com/)
+- [GitHub](https://github.com/io-nexus/tio-boot) | [文档](https://tio-boot.litongjava.com/)
 
 **tio-boot-admin**
 
 - 基于 tio-boot 的后端开发脚手架，支持快速构建高性能应用
-- [GitHub](https://github.com/litongjava/tio-boot-admin)
+- [GitHub](https://github.com/io-nexus/tio-boot-admin)
 
 **tio-boot-admin-react**
 
