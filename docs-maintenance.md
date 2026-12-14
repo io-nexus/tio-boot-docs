@@ -1,5 +1,10 @@
 # 文档补全与维护记录
 
+## 2026-12-14：tio-boot 两端默认协商 WebSocket 压缩
+
+- `docs/zh/08_websocket/01.md` 更新服务端与 Java 客户端的默认行为、关闭方式、消息阈值、分片处理和解压上限。区分框架与代理上游 Netty 的设置。
+- `pnpm run docs:build` 成功，生成页面、侧栏链接及 `ai/chunks.jsonl` 已核对。`pnpm run docs:check` 仍有下文所述的 4 个未列入导航的页面，缺失链接、缺失导航和章节错误均为 0；`pnpm run docs:check-ai` 仍在 `zh/75_examples/11.md` 的静态跳转断言失败。
+
 ## 2026-12-14：代理中的 WebSocket 消息压缩
 
 - `docs/zh/08_websocket/01.md` 增加 `permessage-deflate` 一节，区分接入和上游两次握手，说明如何核对扩展、帧标志和实际载荷大小。
