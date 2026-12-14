@@ -1,5 +1,11 @@
 # 文档补全与维护记录
 
+## 2026-12-14：代理中的 WebSocket 消息压缩
+
+- `docs/zh/08_websocket/01.md` 增加 `permessage-deflate` 一节，区分接入和上游两次握手，说明如何核对扩展、帧标志和实际载荷大小。
+- `pnpm run docs:build` 成功。生成页面中该节的导航链接与 `id` 一致，`ai/chunks.jsonl` 也收录了该节。
+- `pnpm run docs:check` 与 HEAD 的审计结果完全一致：缺失链接、缺失导航和章节错误均为 0，仍有 4 个未列入导航的页面。`pnpm run docs:check-ai` 在 `zh/75_examples/11.md` 的静态跳转断言失败；用 HEAD 的配置生成的 `_redirects` 与本次相同，达到 2000 条上限后该地址使用 HTML 跳转页。
+
 ## 2026-11-14：tio-boot-cloud 更名为 tio-cloud
 
 - 章节目录 `docs/zh/77_cloud` 改为 `docs/zh/77_tio-cloud`。仓库的 `audit-docs.mjs` 要求章节目录形如 `NN_xxx`，所以保留两位数字前缀。
