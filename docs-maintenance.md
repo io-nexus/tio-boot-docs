@@ -1,5 +1,10 @@
 # 文档补全与维护记录
 
+## 2026-12-16：Fastjson2 依赖示例统一到 2.0.66
+
+- 24 篇文档中的 27 处 Maven 依赖和 1 处 Gradle 依赖与 [tio-boot 父 POM](https://github.com/io-nexus/tio-boot/commit/2e8f827aff93d43aba54e844f0f280c27585343c) 一致。补齐代理、邮件和 Nacos 示例中只定义版本属性却未引用的依赖，修正邮件页的 XML 代码块。三篇历史压测保留原测试版本说明，未重测或改写性能数据。
+- `pnpm run docs:build` 成功。逐页检查 HTML 代码块和 `ai/chunks.jsonl`，24 页均显示 `2.0.66`，JSON 页的两个 Fastjson2 锚点均有对应链接。`pnpm run docs:check` 输出与修改前完全一致，仍有 4 页未列入导航。`pnpm run docs:check-ai` 仍在 `zh/75_examples/11.md` 的静态跳转断言失败，`_redirects` 与原构建一致，该页的 HTML 跳转存在。
+
 ## 2026-12-14：tio-boot 两端默认协商 WebSocket 压缩
 
 - `docs/zh/08_websocket/01.md` 更新服务端与 Java 客户端的默认行为、关闭方式、消息阈值、分片处理和解压上限。区分框架与代理上游 Netty 的设置。
