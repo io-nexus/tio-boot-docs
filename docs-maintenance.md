@@ -1,5 +1,10 @@
 # 文档补全与维护记录
 
+## 2026-12-16：TioJson 的 UTF-8 输出
+
+- `docs/zh/05_json/01.md` 说明 [Tio `8b8aee3`](https://github.com/io-nexus/tio-boot/commit/8b8aee3a9354b040ecb2a3beacada6ca902b782c) 的 `writeJson` 两个重载、流的所有权和 `null` 语义，区分 MixedJson 的文本输出与 FastJson2 字节数组路径。
+- `pnpm run docs:build` 成功。JDK 21 运行新示例输出正确，HTML 有唯一的 `_5-将-json-写入-utf-8-流` 锚点和四条对应链接，示例出现在代码块及 AI 分块中。沿用站点原有侧栏折叠设置。`pnpm run docs:check` 和 `pnpm run docs:check-ai` 的输出与上次逐字节一致，仍有四个未列入导航的页面及 `zh/75_examples/11.md` 的跳转断言失败。
+
 ## 2026-12-16：Fastjson2 依赖示例统一到 2.0.66
 
 - 24 篇文档中的 27 处 Maven 依赖和 1 处 Gradle 依赖与 [tio-boot 父 POM](https://github.com/io-nexus/tio-boot/commit/2e8f827aff93d43aba54e844f0f280c27585343c) 一致。补齐代理、邮件和 Nacos 示例中只定义版本属性却未引用的依赖，修正邮件页的 XML 代码块。三篇历史压测保留原测试版本说明，未重测或改写性能数据。
