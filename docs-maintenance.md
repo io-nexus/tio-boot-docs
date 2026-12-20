@@ -799,3 +799,9 @@
 - 新增[公网下载地址校验与游标分页](./docs/zh/06_web/50.md)、[消息路由与 Redis 跨实例推送](./docs/zh/08_websocket/03.md)，同步章节入口和侧边栏。
 - pnpm 12.14.0 冻结安装因未批准的 `@parcel/watcher` 脚本报告 `ERR_PNPM_IGNORED_BUILDS`；保留脚本禁用，以 `pnpm --config.strict-dep-builds=false install --frozen-lockfile --ignore-scripts` 完成。`pnpm docs:build` 通过，抽查两篇新增页面及 SSE 标题锚点与侧边栏链接一致。
 - `pnpm docs:check` 检查 706 篇 Markdown，失效链接、导航引用缺失和章节错误均为 0；仍有 4 篇既有页面未列入导航，退出码为 1。
+
+## 2026-12-20：补齐侧栏与迁出页面的 301 跳转
+
+- 将嵌入式 FRP、java-llm-proxy 构建、视频尺寸与布局、视频配套 PPT 四篇加入原章节侧栏，补上 java-llm-proxy 章节目录中的构建入口。Chromium 从三个章节首页逐一点击，四个页面均显示对应正文标题。
+- 静态规则达到配额时，保留已迁出页面的直接 301，让普通历史别名回退到生成的 HTML。验证 1,999、2,000、2,001 和 2,100 条输入；构建结果包含 2,000 条静态规则和 100 条通配规则，三个迁出页面均有直接 301。
+- `pnpm run docs:check`、`pnpm run docs:build` 和 `pnpm run docs:check-ai` 全部通过。706 页无遗漏导航、缺失链接、无效导航或章节编号错误；AI 产物检查覆盖 8,878 个分块和 3,307 个跳转页面。

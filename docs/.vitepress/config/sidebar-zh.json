@@ -607,7 +607,8 @@
               "/zh/34_tio/30-decode-runnable.md",
               "/zh/34_tio/31-stability-resource-management.md",
               "/zh/34_tio/32-source-code-guide.md",
-              "/zh/34_tio/33-buffer-reuse.md"
+              "/zh/34_tio/33-buffer-reuse.md",
+              "/zh/34_tio/34-embedded-frp.md"
             ]
           }
         ],
@@ -1106,7 +1107,8 @@
         "text": "67 · java-llm-proxy",
         "children": [
           "/zh/67_java-llm-proxy/readme.md",
-          "/zh/67_java-llm-proxy/01.md"
+          "/zh/67_java-llm-proxy/01.md",
+          "/zh/67_java-llm-proxy/02.md"
         ],
         "collapsible": true
       },
@@ -1120,7 +1122,9 @@
           "/zh/68_java-kit-server/04.md",
           "/zh/68_java-kit-server/05.md",
           "/zh/68_java-kit-server/06.md",
-          "/zh/68_java-kit-server/07.md"
+          "/zh/68_java-kit-server/07.md",
+          "/zh/68_java-kit-server/08-video-size-layout.md",
+          "/zh/68_java-kit-server/09-ppt-download.md"
         ],
         "collapsible": true
       },

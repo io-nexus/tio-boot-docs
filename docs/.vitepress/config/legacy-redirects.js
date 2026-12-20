@@ -39,10 +39,10 @@ export function buildRedirectRules(entries, occupied) {
   }
   for (const [source, target] of roots) exact.set(source, target);
   if (exact.size > 2000) {
-    // Hosts cap static redirect rules; each mapping also gets a generated redirect page,
-    // so drop the newest non-root rules instead of failing the build.
+    // Keep direct 301s for moved pages: legacy aliases can point to these occupied
+    // paths. Only ordinary aliases should fall back to their generated HTML pages.
     const isRoot = source => source.endsWith('/index.html') || roots.has(source);
-    const removable = [...exact.keys()].filter(source => !isRoot(source));
+    const removable = [...exact.keys()].filter(source => !isRoot(source) && !occupied.has(source.toLowerCase()));
     let dropped = 0;
     while (exact.size > 2000 && removable.length) {
       exact.delete(removable.pop());
