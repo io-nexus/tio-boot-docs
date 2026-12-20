@@ -40,7 +40,7 @@
 
 ## 2026-11-14：ZooKeeper 安装独立成页并补充 Windows 安装
 
-- 原 `76_dubbo/03.md` 的“安装 zookeeper”一节移到新页 [安装 ZooKeeper](./docs/zh/76_dubbo/02.md)，原位置保留一句指向新页的说明。侧边栏 76 章补上 `02.md` 条目。
+- 原 `76_dubbo/03.md` 的“安装 zookeeper”一节移到新页 [安装 ZooKeeper](./docs/zh/77_dubbo/02.md)，原位置保留一句指向新页的说明。侧边栏 76 章补上 `02.md` 条目。
 - 新页按 Linux、Windows 分开写：下载、解压、`zoo.cfg` 配置、启动、状态检查、关闭、开机自启。Windows 部分补充：3.7.2 只提供 `tar.gz`，用系统自带的 `tar` 解压；`dataDir` 用正斜杠，避免 properties 把反斜杠当转义符；`zkServer.cmd` 依赖 `JAVA_HOME`，在前台运行，没有 `start` 子命令，多传参数会退化为 standalone 并抛 `NumberFormatException`；用 `zkCli.cmd` 验证连接。
 - 原来的三个裸端口号改为说明用途：2181 是客户端端口，8080 是 3.5 起内置的 AdminServer。
 - Windows 步骤在 3.7.2 + JDK 21 上实际启动验证，日志出现 `binding to port 0.0.0.0/0.0.0.0:2181` 与 `PrepRequestProcessor (sid:0) started`。
@@ -122,7 +122,7 @@
 ## 2026-10-24：tio-boot 调用 Agent CLI，SSE 示例与源码对齐
 
 - 新增 [tio-boot 调用 Agent CLI：agent-cli-sdk](./docs/zh/64_ai-coding/03.md)：SDK 选项组装、服务端工具权限（`CanUseTool`）、JVM 内 MCP 工具（`SdkMcpServer`）、一次性查询接口、SSE 流式接口（`StreamEvent.getTextDelta()`）、多轮会话与回合中查询状态/中断、路由与 Token 拦截器、全局异常处理。全部示例带完整 import，12 个完整类一起编译通过。同步目录页与站点侧边栏。
-- [Server-Sent Events (SSE)](./docs/zh/06_web/29.md)：剩余两处 `SsePacket` 导入改为 `nexus.io.http.common.sse.SsePacket`；`setServerSentEventsHeader()` 改为源码中的 `addServerSentEventsHeader()`（同时修正 [示例 05](./docs/zh/75_examples/05.md)）。
+- [Server-Sent Events (SSE)](./docs/zh/06_web/29.md)：剩余两处 `SsePacket` 导入改为 `nexus.io.http.common.sse.SsePacket`；`setServerSentEventsHeader()` 改为源码中的 `addServerSentEventsHeader()`（同时修正 [示例 05](./docs/zh/76_examples/05.md)）。
 
 ## 2026-10-19：注解包名、WebSocket 绑定接口与按方法注册路由
 
@@ -681,7 +681,7 @@
 - [源码入口](<docs/zh/78_source-code/01.md>)、[启动与关闭](<docs/zh/78_source-code/03.md>)、[请求分发](<docs/zh/78_source-code/04.md>)。
 - [底层 HTTP 服务与 tio-boot 的边界](<docs/zh/35_tio-http-server/06.md>)。
 - [ApiTable 权限](https://api-table.io.nexus/10.html) 与 [故障定位](https://api-table.io.nexus/11.html)。
-- 后台 [字段联动](<./docs/zh/74_tio-boot-admin/11.md>)、[Word](<./docs/zh/74_tio-boot-admin/12.md>)、[PDF](<./docs/zh/74_tio-boot-admin/13.md>) 管理：补充业务设计、SQL 和验收条件，不宣称已有转换/编辑服务。
+- 后台 [字段联动](<./docs/zh/75_tio-boot-admin/11.md>)、[Word](<./docs/zh/75_tio-boot-admin/12.md>)、[PDF](<./docs/zh/75_tio-boot-admin/13.md>) 管理：补充业务设计、SQL 和验收条件，不宣称已有转换/编辑服务。
 - 历史部署页增加替代入口，多图上传补配置引用并取消示例中的 DROP TABLE，修正 PostgreSQL 依赖 XML 和 SMTP 地址链接。
 
 ### 验证范围
@@ -741,7 +741,7 @@
 - tio-boot 和同 reactor HTTP 模块以 JDK 8 本地 install，tio-boot-admin 以 JDK 21 本地 install。已检查 jar 类文件版本：tio-boot 为 52，admin-base/web 为 65。
 - 新增方法路由、RouteMatch/metadata、doBeforeRoute、RequestIdentity；修正拦截器合并及请求上下文释放时机。9 项路由测试、5 项请求链测试、1 项 admin 组合测试实际执行通过。
 - 米旺迁移到方法路由、MiAuthInterceptor 与 DbPro；37 项测试通过，包含独立 PostgreSQL schema、JSONB、共享事务、真实 HTTP 方法/权限/HEAD/预检验证。服务在 8100 完成启动冒烟。
-- 新增 [方法路由与业务鉴权](<./docs/zh/74_tio-boot-admin/19.md>)、[Db PostgreSQL 实践](https://java-db.io.nexus/32.html)，同步路由源码说明、入门与相关目录。
+- 新增 [方法路由与业务鉴权](<./docs/zh/75_tio-boot-admin/19.md>)、[Db PostgreSQL 实践](https://java-db.io.nexus/32.html)，同步路由源码说明、入门与相关目录。
 - docs:check：721 个 Markdown，本地链接缺失 0、导航缺失 0；既有 29 个短页候选仍单独记录。
 - docs:build：722 页面，272.26 秒成功。构建仍提示大 chunk 与 15.3 MB 搜索 worker 未预缓存。
 - 本轮未执行生产数据库初始化 SQL；本地 Maven install 不代表已发布 Maven Central。
@@ -805,3 +805,10 @@
 - 将嵌入式 FRP、java-llm-proxy 构建、视频尺寸与布局、视频配套 PPT 四篇加入原章节侧栏，补上 java-llm-proxy 章节目录中的构建入口。Chromium 从三个章节首页逐一点击，四个页面均显示对应正文标题。
 - 静态规则达到配额时，保留已迁出页面的直接 301，让普通历史别名回退到生成的 HTML。验证 1,999、2,000、2,001 和 2,100 条输入；构建结果包含 2,000 条静态规则和 100 条通配规则，三个迁出页面均有直接 301。
 - `pnpm run docs:check`、`pnpm run docs:build` 和 `pnpm run docs:check-ai` 全部通过。706 页无遗漏导航、缺失链接、无效导航或章节编号错误；AI 产物检查覆盖 8,878 个分块和 3,307 个跳转页面。
+
+## 2026-12-20：在 Admin 前新增 tio-boot-extensions
+
+- 新增第 74 章 [tio-boot-extensions](./docs/zh/74_tio-boot-extensions/index.md) 导读及八篇指南。原 WebSocket 文章保留消息路由、推送原理和节标题，跨实例代码移入扩展章。Admin 仍说明业务配置和接口。
+- 原第 74–80 章顺延为 75–81，更新导航、正文链接及既有别名的目标。改号涉及的 79 个页面不生成旧路径跳转；逐项核对构建目录和 `_redirects`，未发现对应跳转页、精确规则或通配规则。原有三篇迁至面试题站点的外链不变。
+- `pnpm run docs:check`、`pnpm run docs:build`、`pnpm run docs:check-ai` 通过，715 页、8,916 个分块，未发现失效链接、缺失导航、遗漏页面或章节错误。第 74–81 章的 990 个锚点目标和 25 张本地图片均存在。
+- Chromium 实测中文首页、扩展导读到八篇正文、侧栏返回、章节顺序、顶部菜单和 WebSocket 原文入口。JDK 8 编译十段示例，离线运行 SQLite 双库查询、模板渲染、OAuth 授权地址与无效回调检查，以及七牛、MinIO、AWS 签名示例；未调用真实厂商服务。

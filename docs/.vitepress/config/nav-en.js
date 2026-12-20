@@ -18,8 +18,11 @@ export default [
   },
 
   {
-    text: "Tio Boot Admin",
-    children: [{ text: "Tio Boot Admin", link: "/zh/74_tio-boot-admin/01" }],
+    text: "扩展与后台",
+    children: [
+      { text: "tio-boot-extensions", link: "/zh/74_tio-boot-extensions/" },
+      { text: "tio-boot-admin", link: "/zh/75_tio-boot-admin/" },
+    ],
   },
   {
     text: "实战项目",
@@ -36,13 +39,13 @@ export default [
   {
     text: "tio-cloud",
     children: [
-      { text: "Dubbo", link: "/zh/76_dubbo/01" },
-      { text: "tio-cloud", link: "/zh/77_tio-cloud/01" },
+      { text: "Dubbo", link: "/zh/77_dubbo/01" },
+      { text: "tio-cloud", link: "/zh/78_tio-cloud/01" },
     ],
   },
   {
     text: "最佳实践",
-    children: [{ text: "案例", link: "/zh/75_examples/01" }],
+    children: [{ text: "案例", link: "/zh/76_examples/01" }],
   },
 
   "/about",

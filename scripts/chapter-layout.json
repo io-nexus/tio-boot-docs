@@ -404,12 +404,17 @@
           "previous": "73_tio-sip"
         },
         {
-          "directory": "74_tio-boot-admin",
+          "directory": "74_tio-boot-extensions",
+          "title": "tio-boot-extensions",
+          "previous": null
+        },
+        {
+          "directory": "75_tio-boot-admin",
           "title": "tio-boot-admin",
           "previous": "65_tio-boot-admin"
         },
         {
-          "directory": "75_examples",
+          "directory": "76_examples",
           "title": "案例",
           "previous": "77_案例"
         }
@@ -419,12 +424,12 @@
       "title": "tio-cloud",
       "chapters": [
         {
-          "directory": "76_dubbo",
+          "directory": "77_dubbo",
           "title": "Dubbo",
           "previous": "38_dubbo"
         },
         {
-          "directory": "77_tio-cloud",
+          "directory": "78_tio-cloud",
           "title": "tio-cloud",
           "previous": null
         }
@@ -434,7 +439,7 @@
       "title": "测试",
       "chapters": [
         {
-          "directory": "78_performance",
+          "directory": "79_performance",
           "title": "性能测试",
           "previous": "75_性能测试"
         }
@@ -444,12 +449,12 @@
       "title": "原理",
       "chapters": [
         {
-          "directory": "79_internals",
+          "directory": "80_internals",
           "title": "原理",
           "previous": "04_原理"
         },
         {
-          "directory": "80_source-code",
+          "directory": "81_source-code",
           "title": "源码解析",
           "previous": "76_tio-boot"
         }

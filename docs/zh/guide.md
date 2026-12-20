@@ -124,19 +124,20 @@
 - [71 · tio-mcp-server](./71_tio-mcp-server/index.md)
 - [72 · tio-log-server](./72_tio-log-server/index.md)
 - [73 · tio-sip](./73_tio-sip/index.md)
-- [74 · tio-boot-admin](./74_tio-boot-admin/index.md)
-- [75 · 案例](./75_examples/index.md)
+- [74 · tio-boot-extensions](./74_tio-boot-extensions/index.md)
+- [75 · tio-boot-admin](./75_tio-boot-admin/index.md)
+- [76 · 案例](./76_examples/index.md)
 
 ## tio-cloud
 
-- [76 · Dubbo](./76_dubbo/index.md)
-- [77 · tio-cloud](./77_tio-cloud/index.md)
+- [77 · Dubbo](./77_dubbo/index.md)
+- [78 · tio-cloud](./78_tio-cloud/index.md)
 
 ## 测试
 
-- [78 · 性能测试](./78_performance/index.md)
+- [79 · 性能测试](./79_performance/index.md)
 
 ## 原理
 
-- [79 · 原理](./79_internals/index.md)
-- [80 · 源码解析](./80_source-code/index.md)
+- [80 · 原理](./80_internals/index.md)
+- [81 · 源码解析](./81_source-code/index.md)

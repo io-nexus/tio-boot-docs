@@ -38,7 +38,7 @@
   "magic-script": "40_magic-script",
   "groovy": "41_groovy",
   "crawling": "42_crawling",
-  "dubbo": "76_dubbo",
+  "dubbo": "77_dubbo",
   "spring": "44_spring",
   "spring-cloud": "45_spring-cloud",
   "quarkus": "46_quarkus",
@@ -65,10 +65,11 @@
   "tio-mcp-server": "71_tio-mcp-server",
   "tio-log-server": "72_tio-log-server",
   "tio-sip": "73_tio-sip",
-  "tio-boot-admin": "74_tio-boot-admin",
-  "examples": "75_examples",
-  "performance": "78_performance",
-  "internals": "79_internals",
-  "source-code": "80_source-code",
-  "cloud": "77_tio-cloud"
+  "tio-boot-extensions": "74_tio-boot-extensions",
+  "tio-boot-admin": "75_tio-boot-admin",
+  "examples": "76_examples",
+  "performance": "79_performance",
+  "internals": "80_internals",
+  "source-code": "81_source-code",
+  "cloud": "78_tio-cloud"
 }

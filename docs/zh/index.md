@@ -11,6 +11,9 @@ hero:
     - theme: brand
       text: Get Started
       link: /zh/01_introduction/02.html
+    - theme: alt
+      text: tio-boot-extensions
+      link: /zh/74_tio-boot-extensions/
 features:
   - title: 好用至上
     details: 简洁,好用,开发快,运行快,性能高
