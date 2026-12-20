@@ -104,7 +104,8 @@
               "/zh/06_web/03.md",
               "/zh/06_web/04.md",
               "/zh/06_web/15.md",
-              "/zh/06_web/46.md"
+              "/zh/06_web/46.md",
+              "/zh/06_web/50.md"
             ]
           },
           {
@@ -186,7 +187,8 @@
         "children": [
           "/zh/08_websocket/readme.md",
           "/zh/08_websocket/01.md",
-          "/zh/08_websocket/02.md"
+          "/zh/08_websocket/02.md",
+          "/zh/08_websocket/03.md"
         ],
         "collapsible": true
       },

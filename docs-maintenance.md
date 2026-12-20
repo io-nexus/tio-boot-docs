@@ -791,3 +791,11 @@
 - 明确 `getRequestMap()` 复用已经解码的查询和表单参数，重复字段取首值，返回值可独立修改；JSON 正文通过独立方法读取，不合并查询字段。
 - 补充 JSON provider 的类型转换及异常语义，全局异常处理器将参数校验与 JSON 解析异常转换为 HTTP 400；字段规则保留在调用 `ParameterValidator` 的独立工具类中。
 - 验证：HTTP 公共模块构建通过，10 项请求参数回归测试通过；文档检查未发现失效链接、导航引用缺失或章节编号错误。全站检查仍有此前记录的 4 篇未列入导航的页面。
+
+## 2026-12-20：2.1.9 源码接入与跨实例推送
+
+- 同步 Admin 的数据库和 Redis 扩展、默认值与空白判断，补充 Cloud 的多服务注册、接口 RPC、可信头与在线路由，示例统一使用 `demo-dev` 命名空间。
+- 更新[版本与依赖管理](./docs/zh/01_introduction/07.md)、[非分块 SSE](./docs/zh/06_web/29.md) 及英文 Quick Start，区分 BOM、可选扩展与工程生成器，说明 LF、多行编码与断连处理。
+- 新增[公网下载地址校验与游标分页](./docs/zh/06_web/50.md)、[消息路由与 Redis 跨实例推送](./docs/zh/08_websocket/03.md)，同步章节入口和侧边栏。
+- pnpm 12.14.0 冻结安装因未批准的 `@parcel/watcher` 脚本报告 `ERR_PNPM_IGNORED_BUILDS`；保留脚本禁用，以 `pnpm --config.strict-dep-builds=false install --frozen-lockfile --ignore-scripts` 完成。`pnpm docs:build` 通过，抽查两篇新增页面及 SSE 标题锚点与侧边栏链接一致。
+- `pnpm docs:check` 检查 706 篇 Markdown，失效链接、导航引用缺失和章节错误均为 0；仍有 4 篇既有页面未列入导航，退出码为 1。
